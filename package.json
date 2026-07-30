@@ -1,0 +1,25 @@
+{
+  "name": "elements-invoice",
+  "version": "1.0.0",
+  "description": "One React invoice component, rendered as an email, a web page, and a print-ready PDF document — built with Unlayer Elements.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "render": "tsx scripts/render.jsx",
+    "web": "vite",
+    "build:web": "vite build"
+  },
+  "keywords": ["unlayer", "elements", "react", "email", "invoice", "pdf"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@unlayer/react-elements": "^0.1.20",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.5",
+    "tsx": "^4.23.1",
+    "vite": "^8.2.0"
+  }
+}
