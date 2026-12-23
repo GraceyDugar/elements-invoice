@@ -12,7 +12,7 @@ info, a line-item table, and totals — rendered three different ways using
 | `<Page>` | Responsive, live React web page | Hosted "order status" page a customer can revisit |
 | `<Document>` | Print-ready HTML | Downloadable invoice — open and "Print → Save as PDF" |
 
-This is the exact problem Elements is built for: most apps end up
+This is quite the exact problem Elements is built for: most apps end up
 maintaining three separate implementations of the same invoice/receipt
 (one hand-coded HTML email, one React page, one PDF template). Here it's
 one file.
